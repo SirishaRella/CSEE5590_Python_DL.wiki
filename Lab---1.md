@@ -1,4 +1,3 @@
-**Team ID's: **
 
 **Team Members**
 * Rella Sirisha - 30
