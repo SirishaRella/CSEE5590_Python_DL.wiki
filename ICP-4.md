@@ -19,6 +19,8 @@ Naive Bayes algorithm calculates the probability of each feature and multiple al
 ![](https://github.com/SirishaRella/CSEE5590_Python_DL/blob/master/ICP's/ICP-4/Documentation/RBF.PNG)
 
 ### Comparison:
+By comparing the below picture we can say SVM Linear is performing better than Naive Bayes theorem. Naive Bayes comes under generative models when it comes for classification. On the other hand, SVM based on discriminant function. According to my research, SVMs are more likely to perform better as they can handle nonlinearities in the data. Naive Bayes performs better when the features are of independent of each which often doesn't happen in reality. That's the reason SVM is performing better on Iris dataset than Naive Bayes 
+
 ![](https://github.com/SirishaRella/CSEE5590_Python_DL/blob/master/ICP's/ICP-4/Documentation/comparsion.png)
 ### References:
 * https://machinelearningmastery.com/k-fold-cross-validation/
