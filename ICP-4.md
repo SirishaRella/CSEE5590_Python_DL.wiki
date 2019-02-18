@@ -19,7 +19,7 @@ Naive Bayes algorithm calculates the probability of each feature and multiple al
 ![](https://github.com/SirishaRella/CSEE5590_Python_DL/blob/master/ICP's/ICP-4/Documentation/RBF.PNG)
 
 ### Comparison:
-
+![](https://github.com/SirishaRella/CSEE5590_Python_DL/blob/master/ICP's/ICP-4/Documentation/comparsion.png)
 ### References:
 * https://machinelearningmastery.com/k-fold-cross-validation/
 * https://www.python-course.eu/naive_bayes_classifier_scikit.php
