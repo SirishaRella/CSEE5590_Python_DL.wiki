@@ -24,7 +24,7 @@ By comparing the below picture we can say SVM Linear is performing better than N
 ![](https://github.com/SirishaRella/CSEE5590_Python_DL/blob/master/ICP's/ICP-4/Documentation/comparsion.png)
 
 ### Conclusion:
-SVM is working better than Naive Bayes Algorithm.
+SVM is performing better than Naive Bayes Algorithm.
 
 ### References:
 * https://machinelearningmastery.com/k-fold-cross-validation/
